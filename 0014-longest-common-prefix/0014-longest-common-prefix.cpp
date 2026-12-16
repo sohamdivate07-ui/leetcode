@@ -1,21 +1,16 @@
 class Solution {
 public:
     string longestCommonPrefix(vector<string>& strs) {
-        string ans = "";
-        int n = strs.size();
-        if (n == 0)
-            return ans;
-        sort(strs.begin(), strs.end());
-        string a = strs[0];
-        string b = strs[n - 1];
-        int p=min(a.size(),b.size());
-        for (int i = 0; i < p; i++) {
-            if (a[i] == b[i])
-                ans += a[i];
-            else
-                break;
+        if(strs.empty()) return "";
+        string prefix=strs[0];
+        for(int i=1;i<strs.size();i++)
+        {
+            while(strs[i].find(prefix)!=0)
+            {
+                prefix.pop_back();
+                if(prefix.empty()) return "";
+            }
         }
-
-        return ans;
+        return prefix;
     }
 };
