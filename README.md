@@ -26,6 +26,7 @@
 | [0001-two-sum](https://github.com/sohamdivate07-ui/leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/sohamdivate07-ui/leetcode/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/sohamdivate07-ui/leetcode/tree/master/0141-linked-list-cycle) |
+| [0205-isomorphic-strings](https://github.com/sohamdivate07-ui/leetcode/tree/master/0205-isomorphic-strings) |
 ## Two Pointers
 |  |
 | ------- |
@@ -52,6 +53,7 @@
 | [0020-valid-parentheses](https://github.com/sohamdivate07-ui/leetcode/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/sohamdivate07-ui/leetcode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/sohamdivate07-ui/leetcode/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/sohamdivate07-ui/leetcode/tree/master/0205-isomorphic-strings) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sohamdivate07-ui/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sohamdivate07-ui/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sohamdivate07-ui/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
